@@ -1,0 +1,3 @@
+interface Jogo {
+    void iniciar();
+}
